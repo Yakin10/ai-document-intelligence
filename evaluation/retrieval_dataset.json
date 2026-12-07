@@ -1,0 +1,272 @@
+[
+  {
+    "query": "What is machine learning?",
+    "chunks": [
+      {
+        "id": "chunk_1",
+        "text": "Machine learning models learn patterns from data."
+      },
+      {
+        "id": "chunk_2",
+        "text": "FastAPI exposes machine learning models through HTTP endpoints."
+      },
+      {
+        "id": "chunk_3",
+        "text": "Precision and recall measure model performance."
+      }
+    ],
+    "relevant_chunk_ids": ["chunk_1"]
+  },
+  {
+  "query": "How can I expose a model through an API?",
+  "chunks": [
+    {
+      "id": "chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_2"]
+},
+{
+  "query": "How do we measure model performance?",
+  "chunks": [
+    {
+      "id": "chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_3"]
+},
+{
+  "query": "How do computers learn patterns from examples?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text":"Machine learning models learn patterns from data."
+    },
+    {
+      "id":"chunk_2",
+      "text":"FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id":"chunk_3",
+      "text":"Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_1"]
+},
+{
+  "query": "Which tool allows us to create HTTP endpoints for machine learning models?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_2"]
+},
+{
+  "query": "How can we determine whether a classification model is performing well?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_3"]
+},
+{
+  "query": "What metrics help us understand false positives and missed positive predictions?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_3"]
+},
+{
+  "query": "What is the purpose of an HTTP API in an ML application?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_2"]
+},
+{
+  "query": "What enables a computer system to improve its predictions using historical data?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_1"]
+},
+{
+  "query": "Which evaluation measures help identify how reliable a model's positive predictions are and how many actual positives it detects?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_3"]
+},
+{
+  "query": "How can another application communicate with a machine learning model over the web?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_2"]
+},
+{
+  "query": "What is the central idea behind machine learning?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_1"]
+},
+{
+  "query": "If a model misses many actual positive cases, which evaluation metric should we examine?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_3"]
+},
+{
+  "query": "Which technology can serve a trained ML model as a web service?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_2"]
+},
+{
+  "query": "How do ML algorithms discover useful relationships in a dataset?",
+  "chunks": [
+    {
+      "id":"chunk_1",
+      "text": "Machine learning models learn patterns from data."
+    },
+    {
+      "id": "chunk_2",
+      "text": "FastAPI exposes machine learning models through HTTP endpoints."
+    },
+    {
+      "id": "chunk_3",
+      "text": "Precision and recall measure model performance."
+    }
+  ],
+  "relevant_chunk_ids": ["chunk_1"]
+}
+]
